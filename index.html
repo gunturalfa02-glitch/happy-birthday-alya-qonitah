@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Alya ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/index.umd.js"></script>
+
+</head>
+<body>
+
+<div id="fireworks"></div>
+
+<div class="welcome" id="welcome">
+
+<h1>🎉 Selamat Datang 🎉</h1>
+
+<p>Hari ini adalah hari spesial...</p>
+
+<button id="btn">
+Untuk kamu yang berulang tahun silahkan di klik ❤️
+</button>
+
+</div>
+
+<audio id="music" src="musik.mp3"></audio>
+
+<div class="letter hidden" id="letter">
+
+<div class="paper">
+
+<h2>🎂 Happy Birthday 🎂</h2>
+
+<p>
+
+Halo alya qonitah yang hari ini lagi senyum-senyum sendiri nungguin kado! Selamat ulang tahun ya! 🥳
+
+<br><br>
+
+Berdasarkan hasil pantauan kalender, hari ini usiamu resmi bertambah. Coba ngaca sana, itu kerutan di ujung mata udah mulai menyaingi garis khatulistiwa belum? Inget ya, umur udah nambah, tolong jangan cuma angkanya doang yang naik, tapi jam tidurnya juga. Udah masuk fase gampang masuk angin kan? Nanti kado dariku isinya minyak angin cap kapak sama koyo cabe aja ya, biar encokmu mereda tiap habis jalan jauh.
+
+<br><br>
+
+Di hari yang spesial ini, aku juga mau ngucapin terima kasih sebesar-besarnya.
+
+Makasih udah bertahan sama aku yang kadang moody-an ini. Jujur aja, kadang aku mikir kamu ini aslinya manusia atau siluman sabar. Kalau kesabaran ngadepin aku bisa diuangkan, kamu pasti udah masuk majalah Forbes jadi orang terkaya di dunia sekarang.
+
+<br><br>
+
+Ngomong-ngomong soal kado...
+
+Aku sempet bingung banget mau ngasih apa.
+
+Mau ngasih barang mewah, dompetku langsung teriak minta tolong.
+
+Mau ngasih kejutan romantis ala drakor, takutnya kita malah diketawain temen-temenmu karena cringe.
+
+Jadi, setelah perenungan panjang, aku memutuskan untuk ngasih kamu hal yang paling berharga dan tak ternilai harganya di dunia ini:
+
+<b>Kehadiranku seutuhnya di hidupmu.</b>
+
+(Ea, ngeles aja hadiahmu nyusul sayy 😂)
+
+<br><br>
+
+Di umur yang baru ini, semoga kamu makin sukses, rezekinya makin lancar (biar bisa makan seblak terus 🌶️), sehat selalu, dan yang pasti makin cantikkkkkk.
+
+<br><br>
+
+Selamat menetas, Sayyyy ❤️
+
+Jangan lupa hembuskan napas perlahan waktu niup lilin nanti, jangan sampai nyembur kuah seblak.
+
+<br><br>
+
+<b>Love you sekebon! ❤️</b>
+
+</p>
+
+<button onclick="showPhoto()">Lihat Hadiah Terakhir ❤️</button>
+
+</div>
+
+</div>
+
+<div class="photo hidden" id="photo">
+
+<h2>❤️ Aku & Kamu ❤️</h2>
+
+<img src="foto.jpg">
+
+<h3>Happy Birthday Sayang ❤️</h3>
+
+</div>
+
+<script>
+
+const container=document.getElementById("fireworks");
+
+const fireworks=new Fireworks.default(container,{
+speed:3,
+acceleration:1.05,
+friction:0.98,
+gravity:1.5,
+particles:120,
+traceLength:3,
+explosion:8
+});
+
+fireworks.start();
+
+document.getElementById("btn").onclick=function(){
+
+document.getElementById("welcome").style.display="none";
+
+document.getElementById("letter").classList.remove("hidden");
+
+document.getElementById("music").play();
+
+}
+
+function showPhoto(){
+
+document.getElementById("photo").classList.remove("hidden");
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+
+}
+
+</script>
+</body>
+</html>
